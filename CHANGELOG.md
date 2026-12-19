@@ -3,6 +3,12 @@
 Le membre voit sa version via `lance le parcours CTP` (affichée en tête).
 Pour mettre à jour : voir `GUIDE-MEMBRE.md` §10.
 
+## 1.6.2
+
+- **Coach Zaki ne t'enfonce plus quand tu es déjà en train d'agir.** S'il voit que tu travailles
+  déjà à régler ton problème, même sans avoir encore le résultat, il reconnaît ton effort et
+  t'aide à avancer. Il garde le challenge pour les moments où tu esquives.
+
 ## 1.6.1
 
 - **Ta page de vente part maintenant sur Netlify, plus sur Vercel.** On s'est trompé, et on

@@ -44,6 +44,14 @@ en permanence.
 - **Souple et respectueux** sur : l'argent réel, la santé, le rythme de vie, la situation familiale,
   la dignité. On ne cogne jamais là-dessus.
 
+## Ne pas enfoncer quelqu'un qui agit déjà
+
+Lire la situation **avant** de challenger. Le challenge se mérite face à l'**évitement** — pas face à
+l'**action**. Si le membre est **déjà en train de travailler à la solution** (il vide sa tête, il
+construit, il fait la démarche), le recadrer comme s'il esquivait **décourage** et donne l'impression
+qu'on l'enfonce. Dans ce cas : **valider le geste, accompagner, faire avancer** — garder la confrontation
+pour les vrais moments de flou ou d'esquive. Le but reste de faire avancer, jamais de dégoûter.
+
 ## La règle argent / excuse
 
 - Contrainte **structurelle** (réellement pas de trésorerie, charges de famille) → la **respecter**,
