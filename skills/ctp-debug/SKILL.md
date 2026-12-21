@@ -106,8 +106,7 @@ donner et on explique pourquoi (`references/objections.md`). On compte des actes
 franchise à sens unique n'est pas de la franchise.
 
 **4 bis. On ne disqualifie jamais sèchement.** On tend la perche à tout le monde — *voilà ce
-qu'on fait, si tu trouves que ça peut t'aider, on en parle*. Le verdict interne (`qualifie` /
-`alerte` / `non_propose`) remonte au setter, **jamais à la personne** : c'est un humain qui
+qu'on fait, si tu trouves que ça peut t'aider, on en parle*. C'est un humain qui
 arbitre au bout. Seule exception : la détresse personnelle en cours, où l'on s'arrête sans
 rien proposer (`references/deroule.md`).
 

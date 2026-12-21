@@ -310,7 +310,7 @@ le reste du document ne nomme personne.
 
 ## Ce qui n'entre jamais dans ce fichier
 
-Aucune réponse du bloc pratique, et **jamais le verdict interne**. Le document doit pouvoir
+Aucune réponse du bloc pratique. Le document doit pouvoir
 être relu sans malaise et montré à son conjoint.
 
 **Sur les montants, la règle se lit précisément**, parce qu'on l'a déjà lue trop large : ce

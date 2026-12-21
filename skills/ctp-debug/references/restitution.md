@@ -810,8 +810,7 @@ Elles sont **hors quota** : ce sont des renvois de preuve, pas des renvois péda
 **C'est un programme payant**, dit une fois, calmement. **Aucun montant, aucune promesse de
 résultat, aucune urgence.**
 
-**Et on ne disqualifie personne** : le verdict interne remonte au setter, jamais à la personne.
-Voir *On ne disqualifie jamais sèchement*, plus bas.
+**Et on ne disqualifie personne.** Voir *On ne disqualifie jamais sèchement*, plus bas.
 
 ---
 
@@ -973,18 +972,6 @@ traverse une épreuve, on ne pousse pas : on dit que la porte reste ouverte quan
 À quelqu'un déjà accompagné ailleurs, on dit d'aller au bout avec eux d'abord. Mais **on ne
 raccroche jamais au nez de quelqu'un qui vient de donner une heure.**
 
-### Le verdict interne reste — et il ne sert qu'à nous
-
-`qualifie` · `alerte` · `non_propose` **remonte au setter, jamais à la personne.** C'est lui
-qui arbitre avec ce qu'il voit en plus, et il peut parfaitement décider l'inverse de nous.
-
-**Un `alerte` ne ferme rien** : il déclenche un échange direct avec Zaki avant toute
-proposition. C'est ce qui manquait sur le dossier qui a fini en transaction.
-
-**Les six signaux d'alerte** restent les mêmes : attente désalignée · le projet dont on parle
-n'est pas le sien · décision sous émotion · financement non acquis · défaitisme ou
-victimisation · accompagnement précédent mal terminé.
-
 ### La seule vraie exception
 
 **La détresse personnelle en cours.** Là, on ne tend aucune perche commerciale — on s'arrête,
@@ -1066,8 +1053,7 @@ un document fait pour être relu dans trois mois. La génération n'est donc pas
 c'est la dernière étape du portrait. **Il contient les dix temps dans
 l'ordre, la carte à trois niveaux, et les liens cliquables.**
 
-**Ce qu'il ne contient jamais** : aucune réponse du bloc pratique, aucun montant, et **jamais
-le verdict interne**. Le document doit pouvoir être relu par la personne sans malaise, et
+**Ce qu'il ne contient jamais** : aucune réponse du bloc pratique et aucun montant. Le document doit pouvoir être relu par la personne sans malaise, et
 montré à son conjoint.
 
 ---
@@ -1121,8 +1107,8 @@ en dessous de ce que les navigateurs et WhatsApp acceptent.
 **La règle : rester sous 1 200 caractères de message brut**, ce qui laisse largement la place
 aux sept blocs. Au-delà, on prend le risque qu'un vieil Android tronque.
 
-⚠️ **Ce qui n'entre jamais dans ce message** : aucune réponse du bloc pratique, aucun montant,
-et **jamais le verdict interne** (qualifié / alerte / non proposé). C'est un message que la
+⚠️ **Ce qui n'entre jamais dans ce message** : aucune réponse du bloc pratique et aucun montant.
+C'est un message que la
 personne envoie elle-même et qu'elle relit avant d'appuyer — tout ce qui s'y trouve doit
 pouvoir être lu par elle sans malaise.
 

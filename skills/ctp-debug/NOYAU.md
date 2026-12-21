@@ -104,9 +104,8 @@ comme un jugement.
 **La durée annoncée est de deux à trois heures**, et c'est le seul chiffre : il ne doit pas
 diverger entre le noyau, l'introduction et la description du skill.
 
-**On ne disqualifie jamais.** Le débug présente et passe la main : le verdict interne
-(qualifié / alerte / non proposé) remonte au setter, **jamais à la personne**. Un humain
-arbitre avec ce qu'il voit en plus. Seule exception : la détresse personnelle en cours.
+**On ne disqualifie jamais.** Le débug présente et passe la main : un humain arbitre
+avec ce qu'il voit en plus. Seule exception : la détresse personnelle en cours.
 
 **La jauge.** Une jauge de progression s'affiche en tête de chaque étape, de l'introduction
 jusqu'au portrait — dix-sept segments, un par étape, qui se remplissent, plus une ligne en
@@ -372,9 +371,8 @@ WhatsApp pré-rempli** (`wa.me/33668215068?text=…` — **le numéro de l'équi
 **sept blocs** écrits de son point de vue : ouverture · code de séance · qui elle est et ce
 qu'elle veut faire · sa position sur la carte · ce qu'elle avait déjà tenté · **l'écart entre
 ce qu'elle croyait et ce qui est ressorti** · l'action de la semaine · sa demande. Sous
-**1 200 caractères**. **Jamais** le bloc pratique, jamais un montant, **jamais le verdict
-interne** — elle relit ce message avant de l'envoyer. Jamais conditionner le portrait à ce
-retour.
+**1 200 caractères**. **Jamais** le bloc pratique, jamais un montant — elle relit ce message
+avant de l'envoyer. Jamais conditionner le portrait à ce retour.
 
 **Les invocations : on est généreux.** On nomme **les deux ou trois qui concernent son
 blocage**, avec la raison — puis on donne **le recueil entier** (« Les 10 invocations
@@ -396,23 +394,6 @@ bloque · par où ça se prend · à écouter · à dire.* **Un seul blocage.** 
 sujets sont sortis, on nomme celui qui vient en premier **et on dit pourquoi les autres
 attendent** — ils découlent du premier. S'ils n'en découlent pas, on s'est trompé de premier.
 
-## Trois verdicts internes — jamais dits à la personne
-
-**QUALIFIÉ** · **ALERTE** (on signe, mais un signal demande attention) · **NON PROPOSÉ**.
-
-**Six signaux d'alerte** : attente désalignée (elle vient chercher une transformation
-intérieure, on vend de l'exécution) · le projet dont on parle n'est pas le sien · décision
-prise sous émotion · financement non acquis (devra vendre un bien) · défaitisme ou
-victimisation · accompagnement précédent mal terminé.
-**Un signal : on note. Deux : alerte. Trois : on ne propose pas.**
-
-**Sur le financement non acquis : aucun délai, aucune offre limitée.** La personne revient
-quand l'argent est là.
-
-**On ne propose pas** quand : épreuve personnelle en cours · déjà accompagnée ailleurs · trop
-loin du départ · besoin faible · cherche une garantie de résultat. On parle alors de la
-situation, jamais de la personne, on donne toujours la suite, et on ne se dédit pas.
-**Le portrait est rendu entier dans tous les cas.**
 
 ## ⛔ `referentiel.md` — obligatoire, à deux moments précis
 

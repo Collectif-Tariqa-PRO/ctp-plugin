@@ -116,16 +116,6 @@ Aucun montant, aucune promesse, aucune urgence.
 > là, on ne propose pas dans certaines situations, le portrait est rendu entier — est dit en
 > clair dans la version publique, sous le titre « Quand on ne propose pas le Collectif ».
 
-## Verdicts internes — jamais dits à la personne
-**QUALIFIÉ · ALERTE · NON PROPOSÉ.**
-Signaux d'alerte : attente désalignée · le projet dont on parle n'est pas le sien · décision
-sous émotion · financement non acquis · défaitisme ou victimisation · accompagnement précédent
-mal terminé. **1 = on note, 2 = alerte, 3 = on ne propose pas.**
-**Financement non acquis : aucun délai, aucune offre limitée.** Elle revient quand l'argent est
-là.
-On ne propose pas si : épreuve en cours · déjà accompagnée ailleurs · trop loin du départ ·
-besoin faible · cherche une garantie. On parle de la situation, jamais de la personne, et **le
-portrait est rendu entier dans tous les cas**.
 
 ## Principe qui tient tout
 Le débug reste **entièrement utile à qui n'achètera jamais**. Aucune étape dégradée.
