@@ -6,6 +6,8 @@ porte sa source entre crochets : `[interview]`, `[observation]`, `[donnée]`,
 étiquetée `[hypothèse]` jusqu'à validation.
 
 ```markdown
+> Parcours Mon projet v<metadata.version de ctp-parcours/SKILL.md> · produit le <JJ/MM/AAAA>
+
 # Persona — <Nom court>
 
 > Statut : actif · Créé : AAAA-MM-JJ · Dernière mise à jour : AAAA-MM-JJ
@@ -52,6 +54,8 @@ porte sa source entre crochets : `[interview]`, `[observation]`, `[donnée]`,
 - Ne jamais écraser un fait en silence. Une contradiction → archiver l'ancien
   dans « Journal des changements » avec sa date, puis mettre le nouveau.
 - Mettre à jour « Dernière mise à jour » à chaque modif.
+- La première ligne dit quelle version du parcours a produit le document. On ne la supprime
+  jamais (règle : `ctp-parcours/references/livrables.md`).
 - Garder le doc lisible : préférer des puces courtes aux paragraphes.
 - Export HTML optionnel pour présenter à un humain ; la source markdown reste la
   référence vivante.

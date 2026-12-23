@@ -4,7 +4,8 @@ Tu crois finir le pilier. En vrai, tu **commences** — le vrai travail
 d'entrepreneur démarre ici. Ce module ne se franchit pas parce que le membre a
 tout lu, mais parce qu'il a **posé des actes vérifiables**.
 
-**Livrable :** `mindset/<slug>/commencement.md` — le dossier de passage.
+**Livrable :** `mindset/<slug>/commencement.md` — le dossier de passage, toujours rédigé
+selon `references/gabarit-dossier-de-passage.md`.
 
 ---
 
@@ -34,8 +35,12 @@ il explique toujours pourquoi.
 - [ ] **L'agenda contient les blocs** décidés au module 6, et il les a **tenus
       deux semaines**. C'est ce critère qui distingue une décision d'une
       intention.
-- [ ] Les sept livrables des modules 0 à 6 existent.
-- [ ] **Validé en call** avec le coach individuel.
+- [ ] Les livrables des modules 0 à 6 existent, **listés par nom** :
+      `bilan.md` · `ancrage.md` · `intention.md` · `posture.md` · `les-tiens.md` ·
+      `environnement.md` · `agenda.md`. Un absent s'affiche ⬜, et on le rattrape (voir
+      « La reprise » dans `SKILL.md`). **On ne renumérote jamais** pour paraître complet.
+- [ ] **Validé en call** avec le coach individuel. Ce call a été **réservé au module 6**, au
+      début des deux semaines de blocs. S'il glisse, le dossier dit par qui.
       *En statut `découverte` : cette case n'existe pas — le parcours ne se termine pas sur
       une porte fermée. Poser la **marche 5** de `references/induction.md` : le bilan complet
       de ce qui a été produit, puis le fait que la suite demande quelqu'un en face.*
@@ -58,6 +63,10 @@ parcours de son sens.
 
 Ce n'est pas un échec, et Coach Zaki le dit ainsi. Il identifie **le seul
 critère bloquant**, pose une action datée dessus, et fixe le prochain point.
+
+Chaque glissement est écrit **avec sa cause** : le membre, le coach, ou une cause
+extérieure. Un call annulé côté coach n'est jamais compté comme un manque de rigueur du
+membre.
 
 On ne renvoie jamais le membre refaire l'ensemble du parcours.
 

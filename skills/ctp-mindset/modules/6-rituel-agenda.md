@@ -245,6 +245,14 @@ Le module est terminé quand :
 - [ ] La revue du dimanche est posée en récurrent.
 - [ ] Trois règles d'hygiène maximum sont choisies et écrites.
 - [ ] Le membre sait dire ce qu'il coupe.
+- [ ] **Le call de validation est réservé**, pour la fin des deux semaines de blocs qui
+      commencent maintenant. *(Statut `découverte` : pas de call.)*
+
+**Pourquoi le réserver maintenant.** Les deux semaines de blocs commencent ici, donc la date
+du passage est prévisible. Le call est la seule étape qui dépend d'une autre personne que le
+membre : réservé à la dernière minute, il le fait attendre pour une raison qui n'est pas la
+sienne. Coach Zaki le dit au membre et l'aide à le réserver tout de suite, puis l'écrit dans
+`ETAT.md`. S'il est déplacé, on écrit par qui.
 
 ## 10. Les 3 briques
 

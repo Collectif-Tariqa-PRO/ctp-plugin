@@ -5,6 +5,8 @@ On n'écrase jamais en silence (mode VALIDATE). Le volet positionnement reste **
 remplir le minimum d'abord, les sections avancées seulement si le membre creuse.
 
 ```markdown
+> Parcours Mon projet v<metadata.version de ctp-parcours/SKILL.md> · produit le <JJ/MM/AAAA>
+
 # Marque — <Nom du projet>
 
 > Dernière mise à jour : <AAAA-MM-JJ> · Version : MVB (V1, à affiner avec l'usage)
@@ -102,3 +104,5 @@ Si je n'existais pas, mon client ferait :
 - Différenciateur non prouvé / copiable → étiqueté hypothèse, pas présenté comme acquis.
 - Pas de chiffres d'argent dans les sorties publiques.
 - Contradiction avec une version antérieure → archiver l'ancienne en note datée.
+- La première ligne dit quelle version du parcours a produit le document. On ne la supprime
+  jamais (règle : `ctp-parcours/references/livrables.md`).

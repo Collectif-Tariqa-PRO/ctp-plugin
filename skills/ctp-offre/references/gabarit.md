@@ -4,6 +4,8 @@ Le skill écrit ce fichier dans le projet sous `offres/<slug>.md`. Un fait = une
 source + une date. On n'écrase jamais en silence (mode VALIDATE).
 
 ```markdown
+> Parcours Mon projet v<metadata.version de ctp-parcours/SKILL.md> · produit le <JJ/MM/AAAA>
+
 # Offre — <Nom de l'offre>
 
 > Dernière mise à jour : <AAAA-MM-JJ>
@@ -70,3 +72,5 @@ J'aide <cible> à <transformation> grâce à <ta valeur / ton mécanisme>.
 - Vendre une **transformation**, pas des features.
 - Hypothèse non validée → étiquetée comme telle, jamais présentée comme un fait.
 - Contradiction avec une version antérieure → archiver l'ancienne en note datée.
+- La première ligne dit quelle version du parcours a produit le document. On ne la supprime
+  jamais (règle : `ctp-parcours/references/livrables.md`).

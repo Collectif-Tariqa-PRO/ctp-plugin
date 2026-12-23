@@ -3,6 +3,32 @@
 Le membre voit sa version via `lance le parcours CTP` (affichée en tête).
 Pour mettre à jour : voir `GUIDE-MEMBRE.md` §10.
 
+## 1.7.0
+
+Plus de trou invisible dans le pilier 1.
+
+- **Chaque livrable dit avec quelle version du parcours il a été fait.** Sa première ligne
+  ressemble à ça : `> Parcours Mindset v0.2.0 · produit le 23/12/2026`. Quand la méthode
+  s'améliore, on voit tout de suite ce qui a été fait avant.
+- **Tes livrables sont listés par leur nom, jamais comptés.** Dans la vérification, dans ton
+  dossier de passage et dans ton export, chacun a sa ligne : `bilan.md`, `ancrage.md`,
+  `intention.md`, `posture.md`, `les-tiens.md`, et ainsi de suite. S'il en manque un, il
+  s'affiche ⬜. On ne renumérote jamais rien pour que ça paraisse complet. L'export oubliait
+  justement le module « Toi ↔ les tiens » : c'est corrigé.
+- **Si un module est arrivé après ton démarrage, Coach Zaki te le dit.** À la reprise, il
+  compare tes livrables à la liste du parcours. Exemple : tu as commencé avant le 23/08/2026 ?
+  Il te manque peut-être « Toi ↔ les tiens ». Il te propose de le rattraper, en version courte,
+  au lieu de passer outre.
+- **Tes dossiers de passage ont une forme fixe.** Le commencement (la mi-temps du pilier) et la
+  porte de Mon projet suivent chacun un gabarit : en tête, où tu en es, puis chaque critère
+  avec sa preuve, tes livrables par nom, ton call de validation, les glissements avec leur
+  cause, ta phrase de clôture, et ce que tu emmènes dans la suite.
+- **Ton call de validation se réserve plus tôt.** Pour le commencement, dès le début de tes
+  deux semaines de blocs. Pour la porte de Mon projet, dès que tu lances tes appels
+  exploratoires. C'est la seule étape qui dépend de quelqu'un d'autre que toi : réservé à la
+  dernière minute, il te ferait attendre pour une raison qui n'est pas la tienne. S'il est
+  déplacé, on écrit par qui.
+
 ## 1.6.2
 
 - **Coach Zaki ne t'enfonce plus quand tu es déjà en train d'agir.** S'il voit que tu travailles

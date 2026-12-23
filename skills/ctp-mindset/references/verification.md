@@ -72,8 +72,12 @@ Le parcours se contrôle lui-même. Coach Zaki coche avec le membre, à voix hau
 - [ ] Engagement daté et écrit.
 - [ ] Premier acte public posé, publiquement.
 - [ ] Blocs d'agenda tenus **deux semaines**.
-- [ ] Les sept livrables existent.
-- [ ] Validé en call.
+- [ ] Les livrables des modules 0 à 6, **par nom** : `bilan.md` · `ancrage.md` ·
+      `intention.md` · `posture.md` · `les-tiens.md` · `environnement.md` · `agenda.md`.
+      Un absent s'affiche ⬜. **On ne compte jamais les livrables, on les nomme**, et on ne
+      renumérote jamais les modules pour que le dossier paraisse complet.
+- [ ] Call de validation **réservé dès le début des deux semaines** (module 6), puis tenu.
+- [ ] Le dossier suit `references/gabarit-dossier-de-passage.md`.
 
 ---
 

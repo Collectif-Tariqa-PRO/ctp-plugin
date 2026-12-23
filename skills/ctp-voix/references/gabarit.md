@@ -4,6 +4,8 @@
 jamais en silence (mode VALIDATE).
 
 ```markdown
+> Parcours Mon projet v<metadata.version de ctp-parcours/SKILL.md> · produit le <JJ/MM/AAAA>
+
 # Voix de marque — <Nom du projet>
 
 > Dernière mise à jour : <AAAA-MM-JJ>
@@ -60,3 +62,5 @@ Détail : `references/copywriting.md`.
 - Voix du client ≠ voix CTP : ne jamais coller le style de Zaki par défaut.
 - Si le style nuit à la clarté → arbitrer pour la clarté.
 - Contradiction avec une version antérieure → archiver l'ancienne en note datée.
+- La première ligne dit quelle version du parcours a produit le document. On ne la supprime
+  jamais (règle : `ctp-parcours/references/livrables.md`).

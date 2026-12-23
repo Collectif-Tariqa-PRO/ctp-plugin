@@ -2,7 +2,7 @@
 name: ctp-mindset
 description: Parcours du 1er pilier — Mindset — du Collectif Tariqa PRO. Le tout premier bloc de la méthode : avant l'offre, avant la vente, on capte la vision complète du membre et on installe l'état d'esprit qui tient dans la durée. Coach Zaki enchaîne 8 modules (Le bilan → L'ancrage → Toi ↔ Dieu → Toi ↔ toi-même → Toi ↔ les tiens → Toi ↔ ton environnement → Le rituel & l'agenda → Le commencement), chacun produisant un livrable concret + un outil vivant. Le module agenda est le plus opérationnel : le membre connecte son agenda réel, on y pose ses blocs, et on adapte à sa situation de vie réelle (enfants, salariat, santé, charge familiale). Use when the user asks "par où je commence", "je tourne en rond depuis des mois", "je manque de discipline / de temps", "je suis démotivé", "est-ce que je suis fait pour entreprendre", "je sais pas quoi faire", "salarié ou entrepreneur", "j'ai pas le temps", "organiser mon agenda", "ma femme ne me soutient pas", "mon mari n'est pas d'accord", "je n'ai pas le temps avec les enfants", "parcours mindset", "pilier 1", or when a member starts the CTP method from scratch.
 metadata:
-  version: 0.1.0
+  version: 0.2.0
   category: tariqa-pro
 ---
 
@@ -205,6 +205,10 @@ Un livrable n'est jamais juste un document. Chaque livrable = **3 briques**
 
 Un module n'est pas terminé tant que les 3 briques ne sont pas posées.
 
+**Et chaque livrable porte, en première ligne, la version du parcours qui l'a produit** :
+`> Parcours Mindset v<version> · produit le <date>` (détail dans `references/livrables.md`).
+C'est ce qui permet, à la reprise, de voir un module ajouté depuis.
+
 ## L'adaptation à la vie réelle
 
 Le module de l'agenda ne produit pas un agenda théorique. Il produit un emploi du
@@ -271,3 +275,19 @@ déjà ta réponse, je te la propose et tu corriges. »*
 **On ne saute jamais une étape.** On change seulement la manière de la poser. Le temps gagné
 sur les faits va sur ce qui n'est jamais dans un historique d'IA : les croyances, les
 blocages, ce que le membre n'a jamais formulé.
+
+### Si le membre reprend un parcours déjà commencé
+
+Avant tout, Coach Zaki lit `mindset/<slug>/ETAT.md` et compare la liste des livrables du
+membre au référentiel de `references/livrables.md`, **par nom**.
+
+- Un module est entré dans le parcours **après** le démarrage du membre (colonne « Dans le
+  parcours depuis le »), et son livrable manque ? On le dit franchement, et on propose le
+  rattrapage avant de continuer : *« Depuis que tu as commencé, on a ajouté un module :
+  Toi ↔ les tiens. Il te manque. On le fait maintenant, en version courte ? »*
+- Le rattrapage se fait en version courte, et il suit la règle de validation du module (le
+  module 4 est non bloquant : ses deux premières lignes suffisent).
+- **On ne passe jamais outre en silence, et on ne renumérote jamais.** Un trou visible se
+  rattrape ; un trou invisible devient une génération de membres incomplets.
+- On met à jour `ETAT.md` : la version à la dernière session, et la ligne du livrable.
+

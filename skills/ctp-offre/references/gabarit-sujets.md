@@ -4,6 +4,8 @@ Fichier vivant du membre. Repassé à chaque évolution de l'offre. Jamais écra
 un nouveau passage daté et on garde l'historique.
 
 ```markdown
+> Parcours Mon projet v<metadata.version de ctp-parcours/SKILL.md> · produit le <JJ/MM/AAAA>
+
 # Sujets d'attention — offre « <nom de l'offre> »
 
 > Ce document ne tranche rien. Il liste les points à creuser, à clarifier, ou à porter à
@@ -71,3 +73,5 @@ sur plus de 3 mois…>
   vient pas lui demander des comptes dessus.
 - Un sujet refermé n'est pas supprimé : on le déplace dans une section « Refermés » avec la
   date et ce qui l'a réglé.
+- La première ligne dit quelle version du parcours a produit le document. On ne la supprime
+  jamais (règle : `ctp-parcours/references/livrables.md`).

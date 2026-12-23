@@ -1,6 +1,6 @@
 ---
 name: ctp-export
-description: Compile TOUT le pilier 1 (Mindset) — les deux moitiés : l'état d'esprit (bilan, ancrage, intention, posture, environnement, agenda, commencement + le carnet des remèdes personnalisé) ET Mon projet (persona, offre, marque, voix, page de vente, compliance) — en un livrable vérifiable avec scorecard, GÉNÈRE un pitch puissant (méthode SIRA, < 3 min), et maintient un document de référence vivant. Use when the user asks "exporter mon travail CTP", "générer le livrable", "compiler mes docs", "export CTP", "export complet du parcours", "préparer pour envoi", "rapport de mon projet", "génère mon pitch", "crée mon pitch", "mon elevator pitch", "mon carnet de remèdes", or wants a single shareable deliverable of all CTP work.
+description: Compile TOUT le pilier 1 (Mindset) — les deux moitiés : l'état d'esprit (bilan, ancrage, intention, posture, les tiens, environnement, agenda, commencement + le carnet des remèdes personnalisé) ET Mon projet (persona, offre, marque, voix, page de vente, compliance) — en un livrable vérifiable avec scorecard, GÉNÈRE un pitch puissant (méthode SIRA, < 3 min), et maintient un document de référence vivant. Use when the user asks "exporter mon travail CTP", "générer le livrable", "compiler mes docs", "export CTP", "export complet du parcours", "préparer pour envoi", "rapport de mon projet", "génère mon pitch", "crée mon pitch", "mon elevator pitch", "mon carnet de remèdes", or wants a single shareable deliverable of all CTP work.
 metadata:
   version: 1.3.0
   category: tariqa-pro
@@ -31,6 +31,7 @@ L'export imbrique **l'état d'esprit ET Mon projet**, dans l'ordre du parcours.
 | L'ancrage | `mindset/<slug>/ancrage.md` |
 | Toi ↔ Dieu (intention) | `mindset/<slug>/intention.md` |
 | Toi ↔ toi-même (posture) | `mindset/<slug>/posture.md` |
+| Toi ↔ les tiens | `mindset/<slug>/les-tiens.md` |
 | Toi ↔ ton environnement | `mindset/<slug>/environnement.md` |
 | Le rituel & l'agenda | `mindset/<slug>/agenda.md` |
 | Le commencement | `mindset/<slug>/commencement.md` |
@@ -108,9 +109,13 @@ rangé par problème, trois versions par remède (arabe / phonétique / françai
 | 1. Ancrage | … | … |
 | 2. Toi ↔ Dieu | … | … |
 | 3. Toi ↔ toi-même | … | … |
-| 4. Environnement | … | … |
-| 5. Agenda | … | … |
-| 6. Commencement | … | … |
+| 4. Toi ↔ les tiens | … | … |
+| 5. Environnement | … | … |
+| 6. Agenda | … | … |
+| 7. Commencement | … | … |
+
+Les modules se listent **par nom**, d'après le référentiel `ctp-mindset/references/livrables.md` :
+un module absent reste ⬜, on ne renumérote jamais pour paraître complet.
 
 **Partie 2 — Mon projet**
 | Étape | Statut | Points ouverts |
@@ -138,11 +143,13 @@ rangé par problème, trois versions par remède (arabe / phonétique / françai
 <contenu intégral de mindset/<slug>/intention.md>
 ## 3. Toi ↔ toi-même — la posture
 <contenu intégral de mindset/<slug>/posture.md>
-## 4. Toi ↔ ton environnement
+## 4. Toi ↔ les tiens
+<contenu intégral de mindset/<slug>/les-tiens.md>
+## 5. Toi ↔ ton environnement
 <contenu intégral de mindset/<slug>/environnement.md>
-## 5. Le rituel & l'agenda
+## 6. Le rituel & l'agenda
 <contenu intégral de mindset/<slug>/agenda.md>
-## 6. Le commencement
+## 7. Le commencement
 <contenu intégral de mindset/<slug>/commencement.md>
 
 ## ✦ Le carnet des remèdes
@@ -176,7 +183,7 @@ chaque remède en 3 versions (arabe / phonétique / français) ; lien vers le HT
 ```
 LIVRABLE PILIER 1 (MINDSET) — <projet> — <date>
 État d'esprit : <X>/8 modules · Mon projet : <Y>/4 étapes
-Bilan ✅ · Ancrage ✅ · Toi↔Dieu ✅ · Toi↔toi 🟡 · Env ⬜ · Agenda ⬜ · Commencement ⬜
+Bilan ✅ · Ancrage ✅ · Toi↔Dieu ✅ · Toi↔toi 🟡 · Les tiens ⬜ · Env ⬜ · Agenda ⬜ · Commencement ⬜
 Persona ⬜ · Offre ⬜ · Marque ⬜ · Voix ⬜ · Compliance ⬜
 Page de vente en ligne : <URL ou ⬜ pas encore>
 Points ouverts : <n>

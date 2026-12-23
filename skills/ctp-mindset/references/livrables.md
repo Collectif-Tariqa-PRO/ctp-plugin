@@ -4,16 +4,32 @@
 
 Tout dans `mindset/<slug>/`, où `<slug>` identifie le projet du membre.
 
-| Module | Fichier |
-|---|---|
-| 0 — Le bilan | `bilan.md` |
-| 1 — L'ancrage | `ancrage.md` |
-| 2 — Toi ↔ Dieu | `intention.md` |
-| 3 — Toi ↔ toi-même | `posture.md` |
-| 4 — Toi ↔ les tiens | `les-tiens.md` |
-| 5 — Toi ↔ ton environnement | `environnement.md` |
-| 6 — Le rituel & l'agenda | `agenda.md` |
-| 7 — Le commencement | `commencement.md` |
+| Module | Fichier | Dans le parcours depuis le |
+|---|---|---|
+| 0 — Le bilan | `bilan.md` | 20/07/2026 |
+| 1 — L'ancrage | `ancrage.md` | 20/07/2026 |
+| 2 — Toi ↔ Dieu | `intention.md` | 20/07/2026 |
+| 3 — Toi ↔ toi-même | `posture.md` | 20/07/2026 |
+| 4 — Toi ↔ les tiens | `les-tiens.md` | **23/08/2026** |
+| 5 — Toi ↔ ton environnement | `environnement.md` | 20/07/2026 |
+| 6 — Le rituel & l'agenda | `agenda.md` | 20/07/2026 |
+| 7 — Le commencement | `commencement.md` | 20/07/2026 |
+
+**Ce tableau est le référentiel.** Quand un module s'ajoute, il entre ici avec sa date, et la
+version du parcours monte (`metadata.version` dans `SKILL.md`). C'est lui qu'on recopie, par
+nom, dans `ETAT.md` et dans le dossier de passage.
+
+## Chaque livrable porte la version qui l'a produit
+
+La première ligne de chaque livrable, toujours la même :
+
+```markdown
+> Parcours Mindset v<metadata.version de SKILL.md> · produit le <JJ/MM/AAAA>
+```
+
+Sans elle, une amélioration de la méthode crée une génération de membres avec un trou que
+personne ne voit. Un livrable sans cette ligne a été produit avant le 23/12/2026 : on le date
+avec `ETAT.md`, et on vérifie s'il est antérieur à l'arrivée d'un module (colonne ci-dessus).
 
 ---
 
